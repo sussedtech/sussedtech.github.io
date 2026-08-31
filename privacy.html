@@ -3,43 +3,151 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - SUSS EDTECH</title>
+    <title>Privacy Policy | SUSS EDTECH</title>
     <style>
-        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 20px; max-width: 800px; margin: auto; background-color: #f4f7f6; color: #333; }
-        .container { background-color: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
-        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 0; }
-        h2 { color: #34495e; margin-top: 30px; font-size: 1.2em; }
-        p { margin-bottom: 15px; }
-        a { color: #3498db; text-decoration: none; font-weight: bold; }
-        a:hover { text-decoration: underline; }
-        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.9em; }
-        .footer { margin-top: 40px; font-size: 0.85em; color: #7f8c8d; text-align: center; border-top: 1px solid #eaeaea; padding-top: 20px;}
+        :root {
+            --primary: #0F172A;
+            --secondary: #334155;
+            --accent: #3B82F6;
+            --accent-hover: #2563EB;
+            --bg-color: #F8FAFC;
+            --card-bg: #FFFFFF;
+            --text-main: #1E293B;
+            --text-muted: #64748B;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            padding: 40px;
+            margin-bottom: 40px;
+        }
+
+        .header-container {
+            border-bottom: 2px solid #E2E8F0;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--primary);
+            margin: 10px 0 5px 0;
+            font-size: 2.2em;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+        
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.95em;
+            font-weight: 500;
+            margin: 0;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.3em;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        p { 
+            margin-top: 0; 
+            margin-bottom: 15px; 
+            color: var(--secondary); 
+            font-size: 1.05em;
+        }
+
+        /* Links & Navigation */
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+        
+        a:hover { color: var(--accent-hover); text-decoration: underline; }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            font-size: 0.95em;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            font-weight: 500;
+            background: var(--bg-color);
+            padding: 8px 16px;
+            border-radius: 8px;
+            border: 1px solid #E2E8F0;
+            transition: all 0.2s ease;
+        }
+        
+        .back-link:hover {
+            background: #E2E8F0;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--text-muted);
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 600px) {
+            .card { padding: 25px; }
+        }
     </style>
 </head>
 <body>
 
     <div class="container">
-        <a href="index.html" class="back-link">&larr; Back to Home</a>
         
-        <h1>Privacy Policy</h1>
-        <p><strong>Last Updated:</strong> August 2026</p>
+        <a href="index.html" class="back-link">&larr; Back to Portfolio</a>
         
-        <p>SUSS EDTECH ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we handle data for our offline-first educational and utility applications.</p>
+        <div class="card">
+            <div class="header-container">
+                <h1>Privacy Policy</h1>
+                <p class="last-updated">Last Updated: August 2026</p>
+            </div>
+            
+            <p>At SUSS EDTECH ("we", "our", or "us"), safeguarding your privacy is a core principle[cite: 6]. This Privacy Policy outlines our data practices for our suite of offline-first educational and utility applications[cite: 6].</p>
 
-        <h2>1. Information We Collect</h2>
-        <p>Because our apps are designed to be offline-first, we do not require you to create an account, and we do not actively collect, store, or transmit your personal identifiable information (PII) to our servers.</p>
+            <h2>1. Information We Collect</h2>
+            <p>By design, our applications operate on an offline-first architecture[cite: 6]. We do not require account creation, nor do we actively collect, store, or transmit personally identifiable information (PII) to external servers[cite: 6].</p>
 
-        <h2>2. On-Device Data</h2>
-        <p>Any data you enter into our apps (such as settings, learning progress, or offline records) is stored locally on your device. We do not have access to this data.</p>
+            <h2>2. On-Device Data</h2>
+            <p>All data you generate or enter within our apps—such as application settings, learning progress, and personal records—is stored exclusively and securely on your local device[cite: 6]. We have absolutely no access to this data[cite: 6].</p>
 
-        <h2>3. Third-Party Services</h2>
-        <p>Our apps may use standard third-party services (such as Google Play Services) which may collect anonymous crash reports or usage metrics to help us improve the app. Please refer to Google's privacy policy for more information on how they handle data.</p>
+            <h2>3. Third-Party Services</h2>
+            <p>To ensure stability and performance, our applications may utilize standard third-party infrastructure (such as Google Play Services)[cite: 6]. These services may collect anonymized crash reports or baseline usage metrics to help us improve the app experience[cite: 6]. We encourage you to review Google's privacy policy for further details on their data handling[cite: 6].</p>
 
-        <h2>4. Children's Privacy</h2>
-        <p>Our educational apps are designed to be safe for all ages. We do not knowingly collect personal information from children under the age of 13.</p>
+            <h2>4. Children's Privacy</h2>
+            <p>Our educational applications are thoughtfully designed to be safe and accessible for users of all ages[cite: 6]. We do not knowingly collect or solicit personal information from children under the age of 13[cite: 6].</p>
 
-        <h2>5. Contact Us</h2>
-        <p>If you have any questions about this Privacy Policy, please contact us at: <a href="mailto:suss.edtech@gmail.com">suss.edtech@gmail.com</a></p>
+            <h2>5. Contact Us</h2>
+            <p>If you have any questions or concerns regarding this Privacy Policy, please contact us at: <a href="mailto:suss.edtech@gmail.com">suss.edtech@gmail.com</a>[cite: 6]</p>
+        </div>
 
         <div class="footer">
             &copy; 2026 SUSS EDTECH. All rights reserved.
